@@ -1,0 +1,36 @@
+{
+  "songs": [
+    {
+      "title": "四拍之后",
+      "song_name": "四拍之后",
+      "singer": "合成哼唱",
+      "status": "节选",
+      "style": "serif",
+      "start": 0.5,
+      "end": 8.7,
+      "captions": [
+        {
+          "text": "呜——",
+          "vocal_start": 0,
+          "vocal_end": 3.92,
+          "start": 0,
+          "end": 3.92
+        },
+        {
+          "text": "呜——",
+          "vocal_start": 4,
+          "vocal_end": 7.92,
+          "start": 4,
+          "end": 7.92
+        }
+      ],
+      "opening_candidates": [
+        {
+          "start": 0.5,
+          "end": 8.7,
+          "reason": "从第一拍的哼唱开始，保留末句余音。"
+        }
+      ]
+    }
+  ]
+}
